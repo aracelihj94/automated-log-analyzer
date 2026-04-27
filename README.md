@@ -15,7 +15,7 @@ The purpose of this project is to automate the process of analyzing log files to
 ## How to Run
 1. Make sure Python is installed
 2. Make sure sample_log.txt is in the same folder as the script.
-3. Run: python log_analyzer.py
+3. Run: log_analyzer.py
 
 ### Example Output
 --- Suspicious Activity Report ---
